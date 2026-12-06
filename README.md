@@ -116,3 +116,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <p align="center">
   <sub>Built with ❤️ by Bahattin Yunus. Empowering users, one keystroke at a time.</sub>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
